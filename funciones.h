@@ -1,0 +1,1 @@
+void leerCadena(char *cadena, int n);
